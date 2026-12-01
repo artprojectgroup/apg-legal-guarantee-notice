@@ -69,6 +69,8 @@ Puedes obtener más información sobre **APG Aviso de Garantía Legal** en nuest
 
 Tienes la [documentación completa](https://artprojectgroup.es/documentacion/apg-aviso-de-garantia-legal), con cada ajuste explicado uno a uno.
 
+Y puedes probarlo ya en la [demo](https://demos.artprojectgroup.es/apg-legal-guarantee-notice/): un WordPress completo que se abre en tu propio navegador, con el plugin ya instalado y configurado.
+
 ## Instalación
 
 1. Puedes:

@@ -56,6 +56,8 @@ You can learn more about **APG Legal Guarantee Notice** on our [official website
 
 You can also read the [full documentation](https://artprojectgroup.com/documentation/apg-legal-guarantee-notice), with every setting explained one by one.
 
+Or try it right now in the [live demo](https://demos.artprojectgroup.com/apg-legal-guarantee-notice/): a complete WordPress that opens in your own browser, with the plugin already installed and set up.
+
 == Installation ==
 
 1. Install the plugin in one of the following ways:
