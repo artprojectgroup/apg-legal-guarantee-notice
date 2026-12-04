@@ -132,8 +132,8 @@ function apg_guarantee_garan_store_fields( $product, $years, $producer, $model, 
 			sprintf(
 				/* translators: 1: product or variation name. 2: the value typed. */
 				__( 'EU GARAN, %1$s: "%2$s" is not a valid duration. It has to be more than two years, in whole or half years, such as 3, 5 or 2,5. The duration has not been saved.', 'apg-legal-guarantee-notice' ),
-				$label,
-				$years
+				esc_html( $label ),
+				esc_html( $years )
 			)
 		);
 	} else {
@@ -198,7 +198,7 @@ function apg_guarantee_garan_warn( $product, $label ) {
 			sprintf(
 				/* translators: %s: product or variation name. */
 				__( 'EU GARAN, %s: the label is not shown until the duration, the producer and the model identifier are all filled in, or a label from the producer is uploaded.', 'apg-legal-guarantee-notice' ),
-				$label
+				esc_html( $label )
 			)
 		);
 
@@ -212,7 +212,7 @@ function apg_guarantee_garan_warn( $product, $label ) {
 			sprintf(
 				/* translators: %s: product or variation name. */
 				__( 'EU GARAN, %s: the producer and the model identifier are too long for the line they share on the label, so they are printed smaller than the template sets them. Check the preview and shorten them if you can.', 'apg-legal-guarantee-notice' ),
-				$label
+				esc_html( $label )
 			)
 		);
 	}

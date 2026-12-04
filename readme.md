@@ -11,7 +11,7 @@ Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
 
-Stable tag: 0.5.0
+Stable tag: 0.5.1
 
 WC requires at least: 7.0
 
@@ -142,6 +142,9 @@ Para pintar tus condiciones para profesionales donde se ha ocultado el aviso, us
 No. Aquel es el artículo 11 bis, que añadió la Directiva (UE) 2023/2673, y lo cubre nuestro [APG Desistimiento para WooCommerce](https://wordpress.org/plugins/apg-withdrawal-for-woocommerce/). Este plugin cubre el artículo 22 bis, que es una obligación distinta. Puedes usar los dos a la vez.
 
 ## Changelog
+
+### 0.5.1
+- Seguridad: los mensajes de error de EU GARAN en la pantalla del producto muestran lo tecleado como texto sin formato.
 
 ### 0.5.0
 - Nueva etiqueta GARAN por producto y por variación, dibujada sobre la plantilla de la Comisión y mostrada en la ficha, antes de realizar el pedido, en el carrito y en el correo del pedido.

@@ -5,7 +5,7 @@ Tags: legal guarantee, consumer rights, woocommerce, eu, conformity
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.5.0
+Stable tag: 0.5.1
 WC requires at least: 7.0
 WC tested up to: 11.3.1
 License: GNU General Public License v3 or later
@@ -121,6 +121,9 @@ No. That one is Article 11a, added by Directive (EU) 2023/2673, and it is covere
 2. The settings screen.
 
 == Changelog ==
+= 0.5.1 =
+* Security: the EU GARAN error messages on the product screen show the typed values as plain text.
+
 = 0.5.0 =
 * New EU GARAN label per product and variation, drawn on the Commission's template and shown on the product page, before the place-order button, in the cart and in the order email.
 * The checkout can now show the whole notice with nothing to click, instead of the sentence that opens it.
@@ -154,6 +157,9 @@ No. That one is Article 11a, added by Directive (EU) 2023/2673, and it is covere
 * First release.
 
 == Upgrade Notice ==
+= 0.5.1 =
+* Security fix in the EU GARAN error messages of the product screen.
+
 = 0.5.0 =
 * EU GARAN label per product, the whole notice at the checkout as an option, new product page and cart placements, a record on each order, blocks and a fix for five broken Your Europe links.
 
