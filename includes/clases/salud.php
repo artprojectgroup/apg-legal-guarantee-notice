@@ -71,7 +71,7 @@ function apg_guarantee_site_health_notice() {
 			'apg_guarantee_notice',
 			'critical',
 			__( 'The EU legal guarantee notice is not shown anywhere on the shop', 'apg-legal-guarantee-notice' ),
-			__( 'Article 22a of Directive 2011/83/EU requires the notice to be displayed at shop level, and every placement of the plugin is switched off. Turn on the floating button, the menu or the footer, or place it yourself with the shortcode or the block.', 'apg-legal-guarantee-notice' )
+			__( 'The Commission\'s practical guidelines place the notice as a general reminder on the website of the seller, and every placement of the plugin is switched off. Turn on the floating button, the menu or the footer, or place it yourself with the shortcode or the block.', 'apg-legal-guarantee-notice' )
 		);
 	}
 

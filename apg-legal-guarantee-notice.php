@@ -1,9 +1,9 @@
 <?php
 /*
 Plugin Name: APG Legal Guarantee Notice
-Version: 0.5.1
+Version: 0.5.2
 Plugin URI: https://artprojectgroup.es/plugins-para-wordpress/apg-aviso-de-garantia-legal
-Description: Shows the official EU harmonised notice on the legal guarantee of conformity, as Article 22a of Directive 2011/83/EU requires since 27 September 2026.
+Description: Shows the official EU harmonised notice on the legal guarantee of conformity, in the design Commission Implementing Regulation (EU) 2025/1960 fixes.
 Author URI: https://artprojectgroup.es/
 Author: Art Project Group
 License: GNU General Public License v3 or later
@@ -22,7 +22,7 @@ Domain Path: /languages
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'apg_guarantee_VERSION', '0.5.1' );
+define( 'apg_guarantee_VERSION', '0.5.2' );
 define( 'apg_guarantee_DIRECCION', __FILE__ );
 
 /**
@@ -106,8 +106,8 @@ add_action( 'admin_init', 'apg_guarantee_registra_opciones' );
 /**
  * Whether WooCommerce is running.
  *
- * Article 22a binds anyone selling goods to consumers, not only shops built on a
- * particular plugin, so WooCommerce is welcome but not required. Everything that
+ * The notice is owed by anyone selling goods to consumers, not only by shops
+ * built on a particular plugin, so WooCommerce is welcome but not required. Everything that
  * depends on it asks here first.
  *
  * @return bool

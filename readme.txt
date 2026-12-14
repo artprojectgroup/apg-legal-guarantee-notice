@@ -5,17 +5,17 @@ Tags: legal guarantee, consumer rights, woocommerce, eu, conformity
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.5.1
+Stable tag: 0.5.2
 WC requires at least: 7.0
 WC tested up to: 11.3.1
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
-Shows the official EU notice on the legal guarantee of conformity, mandatory since 27 September 2026, in the 24 official EU languages.
+Shows the official EU notice on the legal guarantee of conformity in the 24 official EU languages, exactly as the European Commission publishes it.
 
 == Description ==
 
-Since **27 September 2026**, Article 22a of Directive 2011/83/EU requires every shop selling goods to consumers to display the **official EU harmonised notice on the legal guarantee of conformity** in a prominent manner. Commission Implementing Regulation (EU) 2025/1960 fixes its design and content, and the notice may not be edited, cropped or redrawn.
+Article 22a of Directive 2011/83/EU, added by Directive (EU) 2024/825, has the Member States require shops selling goods to consumers to display the **official EU harmonised notice on the legal guarantee of conformity** in a prominent manner, and their national provisions apply from **27 September 2026**. Commission Implementing Regulation (EU) 2025/1960, directly applicable in every Member State from that same date, fixes its design and its content: none of its elements may be edited, cropped or redrawn.
 
 **APG Legal Guarantee Notice** ships the notice exactly as the European Commission publishes it, in all 24 official EU languages, and shows each visitor the one in their own language. There is nothing to design and nothing to write.
 
@@ -32,7 +32,7 @@ Since **27 September 2026**, Article 22a of Directive 2011/83/EU requires every 
 * Every placement chooses its own wording style — text, icon and text, or icon only — and its own colours, hover colours and font size, all starting on "inherit from the theme".
 * In the customer order emails, which the guidelines also ask for, with the official PDF attached in the customer's language.
 * The clickable link to Your Europe that has to accompany the notice, in the right language.
-* A national note beside the notice for the three years of legal guarantee in Spain and Portugal and the three years to claim in Sweden, which the uneditable European notice cannot state.
+* A national note beside the notice for the three years of legal guarantee in Spain and Portugal and the three years the seller answers for in Sweden, which the uneditable European notice cannot state.
 * Your own guarantee terms, with a starting text you edit, and a button that creates a page holding both and selects it as your terms page.
 * Shortcodes `[apg_guarantee_notice]`, `[apg_guarantee_terms]` and `[apg_guarantee_button]`, and the same three as blocks, plus a GARAN label block for the product template.
 * A reminder of the legal guarantee and the GARAN label of each line on the PDF invoices of PDF Invoices & Packing Slips for WooCommerce.
@@ -65,18 +65,21 @@ Or try it right now in the [live demo](https://demos.artprojectgroup.com/apg-leg
  * Upload the ZIP file from *Plugins -> Add New -> Upload* in your WordPress admin.
  * Search for **APG Legal Guarantee Notice** under *Plugins -> Add New* and click *Install Now*.
 2. Activate it from the *Plugins* menu.
-3. The floating button appears straight away, which on its own satisfies the obligation. Review *WooCommerce -> Legal guarantee* to move it, restyle it or place it elsewhere.
+3. The floating button appears straight away, which on its own covers the general reminder on the website of the seller. Review *WooCommerce -> Legal guarantee* to move it, restyle it or place it elsewhere.
 
 == Frequently Asked Questions ==
 
 = Do I have to do anything for the notice to be compliant? =
 No. Activating the plugin puts a floating button on every page of your shop, which is the "general reminder on the website of the seller" the Commission's practical guidelines describe, at shop level. The checkout and the order email are on by default too because the guidelines illustrate both. If you switch every placement off, the plugin tells you in the dashboard.
 
+= Is the notice mandatory in my country? =
+Its design is, everywhere: Implementing Regulation (EU) 2025/1960 is directly applicable in every Member State from 27 September 2026, so the notice and the GARAN label look the same in all 27. The obligation to display them is a different matter, because Article 22a of Directive 2011/83/EU is addressed to the Member States and each one writes it into its own law. Germany did, in Article 246a section 1(1) No. 11 EGBGB, which points straight at Annex I of the Regulation. Spain, Portugal and Sweden had notified no transposition measure as of December 2026; in Spain it sits in the draft Ley de Consumo Sostenible, which would put it in Articles 59 bis, 60.2 and 97.1 of the TRLGDCU. Check where your own country stands on the day you read this. This is information, not legal advice.
+
 = Can I edit the notice, translate it myself or crop it? =
 No, and the plugin will not let you. Implementing Regulation (EU) 2025/1960 fixes its design and content, and the guidelines say it must not be distorted or cropped. The plugin bundles the Commission's own files and serves them byte for byte, exactly as they come out of its asset pack.
 
 = My country grants a longer guarantee than the two years in the notice. =
-That is why the national note exists. The notice states the European minimum and cannot say anything else, so the plugin prints your national wording next to it, never inside it. For a shop based in Spain, Portugal or Sweden it starts enabled with the wording of that country, and you can replace it and link it to your terms. The country is read from the WooCommerce base location, never from the language of the site.
+That is why the national note exists, and Article 22a(3) itself foresees it: the notice carries "a general reference to the possibility that the duration of the legal guarantee of conformity may be longer under national law". The notice states the European minimum and cannot say anything else, so the plugin prints your national wording next to it, never inside it. For a shop based in Spain, Portugal or Sweden it starts enabled with the wording of that country, and you can replace it and link it to your terms. The country is read from the WooCommerce base location, never from the language of the site.
 
 = Does it need JavaScript? =
 No. The notice opens with the native popover API, so it works with a keyboard, with a screen reader and with scripts disabled. Focus moves into the modal when it opens and Escape closes it.
@@ -121,6 +124,12 @@ No. That one is Article 11a, added by Directive (EU) 2023/2673, and it is covere
 2. The settings screen.
 
 == Changelog ==
+= 0.5.2 =
+* The legal notes no longer present the Directive as binding on the shop: what each shop owes comes from its own national law, and what applies directly is the Regulation that fixes the design of the notice.
+* The national note for Sweden now states the three years the seller answers for, instead of three years to claim, which is not what the Swedish act says.
+* The national note of a country added with the filter is left to the merchant instead of repeating the Spanish wording.
+* The default guarantee terms no longer take a shorter agreed period on second-hand goods in Spain for granted.
+
 = 0.5.1 =
 * Security: the EU GARAN error messages on the product screen show the typed values as plain text.
 

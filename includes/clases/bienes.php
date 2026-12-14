@@ -2,7 +2,7 @@
 /**
  * Whether there are goods in what is being sold.
  *
- * Article 22a is about goods: the legal guarantee of conformity of Directive
+ * The harmonised notice is about goods: the legal guarantee of conformity of Directive
  * (EU) 2019/771 covers tangible items. A course, a subscription or a download
  * is not one, and a notice telling the buyer of an online course that the item
  * is guaranteed for two years is information that does not apply to them.

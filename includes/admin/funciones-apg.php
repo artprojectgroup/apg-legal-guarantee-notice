@@ -52,8 +52,8 @@ function apg_guarantee_display_modes() {
  */
 function apg_guarantee_get_settings() {
 	$defaults = array(
-		// The floating button is on out of the box: on its own it satisfies the
-		// shop-level obligation, with nothing for the merchant to place.
+		// The floating button is on out of the box: on its own it covers the
+		// shop-level reminder, with nothing for the merchant to place.
 		'float_position'     => 'bottom-right',
 		'footer_enabled'     => '0',
 		'menu_id'            => '0',
@@ -127,10 +127,17 @@ function apg_guarantee_shop_country() {
  * The notice states the two-year European minimum and cannot be edited, so a
  * shop in one of these countries has to tell the customer the rest beside it:
  *
- *  - Spain: three years from delivery on new goods, Article 120.1 TRLGDCU.
- *  - Portugal: three years from delivery, Article 12 of Decree-Law 84/2021.
- *  - Sweden: three years from delivery to claim a lack of conformity, under
- *    the Consumer Sales Act (konsumentköplagen, 2022:260).
+ *  - Spain: three years from delivery on new goods, Article 120.1 TRLGDCU. On
+ *    second-hand goods a shorter period may be agreed, never under one year.
+ *  - Portugal: three years from delivery, Article 12(1) of Decree-Law 84/2021.
+ *    On used movable goods the parties may agree to cut it to 18 months, unless
+ *    the goods are advertised as refurbished, Article 12(3).
+ *  - Sweden: the seller answers for three years from delivery for a lack of
+ *    conformity that was there when the goods were handed over, Chapter 4
+ *    Section 14 of the Consumer Sales Act (konsumentköplagen, 2022:260). The
+ *    time to report it is not counted in years: it is a reasonable time from
+ *    when the consumer should have noticed, and two months is always in time,
+ *    Chapter 5 Section 2. The presumption, on its own, lasts two years.
  *
  * Countries such as Ireland, the Netherlands or Finland tie the period to how
  * long the goods can be expected to last rather than to a number of years, so
@@ -211,12 +218,19 @@ function apg_guarantee_default_national_note() {
 			return __( 'In Portugal the legal guarantee on goods is three years from delivery, longer than the two-year European minimum stated in the notice.', 'apg-legal-guarantee-notice' );
 
 		case 'SE':
-			return __( 'In Sweden you can claim a lack of conformity for three years from delivery, longer than the two-year European minimum stated in the notice.', 'apg-legal-guarantee-notice' );
+			return __( 'In Sweden the seller answers for a lack of conformity for three years from delivery, longer than the two-year European minimum stated in the notice.', 'apg-legal-guarantee-notice' );
+
+		case 'ES':
+			return __( 'In Spain the legal guarantee on new goods is three years from delivery, longer than the two-year European minimum stated in the notice.', 'apg-legal-guarantee-notice' );
 
 		default:
-			// Spain, and also the fallback for a country added with the filter:
-			// it is the wording the plugin has always shipped.
-			return __( 'In Spain the legal guarantee on new goods is three years from delivery, longer than the two-year European minimum stated in the notice.', 'apg-legal-guarantee-notice' );
+			/*
+			 * A country added with the apg_guarantee_national_note_countries
+			 * filter. The plugin does not know its law, and a note that states
+			 * the wrong period is worse than no note at all, so it writes
+			 * nothing and leaves the wording to the merchant.
+			 */
+			return '';
 	}
 }
 
@@ -241,9 +255,9 @@ function apg_guarantee_default_terms_text() {
 	);
 
 	if ( 'ES' === $country ) {
-		$lines[] = __( 'The guarantee runs for three years from delivery on new goods, as Article 120.1 of the Spanish consumer act establishes. On second-hand goods the period is the one agreed at the time of sale, and never less than one year.', 'apg-legal-guarantee-notice' );
+		$lines[] = __( 'The guarantee runs for three years from delivery on new goods, as Article 120.1 of the Spanish consumer act establishes. On second-hand goods we may agree a shorter period at the time of sale, which can never be less than one year.', 'apg-legal-guarantee-notice' );
 	} elseif ( '' !== $country ) {
-		$lines[] = __( 'You can claim the guarantee for three years from delivery, as the consumer law of this country establishes. On second-hand goods the period may be shorter where the law allows it.', 'apg-legal-guarantee-notice' );
+		$lines[] = __( 'The guarantee runs for three years from delivery, as the consumer law of this country establishes. On second-hand goods the period may be shorter where the law allows it.', 'apg-legal-guarantee-notice' );
 	} else {
 		$lines[] = __( 'The guarantee runs for at least two years from delivery. On second-hand goods the period may be shorter, and never less than one year.', 'apg-legal-guarantee-notice' );
 	}

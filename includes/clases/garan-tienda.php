@@ -2,9 +2,11 @@
 /**
  * Shows the EU GARAN label wherever the guidelines ask for it.
  *
- * The seller's obligation is to show the label "in a prominent manner in a way
- * that allows consumers to easily identify which particular good benefits"
- * from it. The guidelines then name three places: with the product before
+ * The information duties of Articles 5(1) and 6(1) of Directive 2011/83/EU ask
+ * for the label "in a prominent manner", and a recital of Directive (EU)
+ * 2024/825 adds that it should be used "in a way that allows consumers to
+ * easily identify which particular good benefits" from it. The guidelines then
+ * name three places: with the product before
  * purchase, directly before the order is placed at the checkout, and in the
  * confirmation email. This file covers the three, plus the cart and the order
  * screen, where it is a line of text.

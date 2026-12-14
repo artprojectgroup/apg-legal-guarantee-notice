@@ -2,14 +2,14 @@
 # This file is distributed under the GNU General Public License v3 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: APG Legal Guarantee Notice 0.5.0\n"
+"Project-Id-Version: APG Legal Guarantee Notice 0.5.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/apg-legal-guarantee-notice\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-23T22:15:46+00:00\n"
+"POT-Creation-Date: 2026-12-14T11:36:01+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: apg-legal-guarantee-notice\n"
@@ -27,7 +27,7 @@ msgstr ""
 
 #. Description of the plugin
 #: apg-legal-guarantee-notice.php
-msgid "Shows the official EU harmonised notice on the legal guarantee of conformity, as Article 22a of Directive 2011/83/EU requires since 27 September 2026."
+msgid "Shows the official EU harmonised notice on the legal guarantee of conformity, in the design Commission Implementing Regulation (EU) 2025/1960 fixes."
 msgstr ""
 
 #. Author of the plugin
@@ -140,7 +140,7 @@ msgid "APG Legal Guarantee Notice Options."
 msgstr ""
 
 #: includes/admin/ajustes.php:133
-msgid "Article 22a of Directive 2011/83/EU has required every shop selling goods to display the official EU notice on the legal guarantee of conformity since 27 September 2026. The plugin ships the notice exactly as the European Commission publishes it, in the 24 official EU languages, and serves the one that matches each visitor."
+msgid "Article 22a of Directive 2011/83/EU, added by Directive (EU) 2024/825, has the Member States require shops selling goods to display the official EU notice on the legal guarantee of conformity, and their national provisions apply from 27 September 2026. Commission Implementing Regulation (EU) 2025/1960, directly applicable from that same date, fixes its design and its content. The plugin ships the notice exactly as the European Commission publishes it, in the 24 official EU languages, and serves the one that matches each visitor."
 msgstr ""
 
 #. translators: %s: two-letter language code, e.g. ES.
@@ -160,7 +160,7 @@ msgid "Floating button"
 msgstr ""
 
 #: includes/admin/ajustes.php:171
-msgid "Floats over the page wherever you choose, on every page of the shop. On its own this satisfies the obligation: the Commission describes the notice as a general reminder placed on the seller's website, at shop level rather than per product."
+msgid "Floats over the page wherever you choose, on every page of the shop. On its own it covers the general reminder the Commission describes: the notice placed on the seller's website, at shop level rather than per product."
 msgstr ""
 
 #: includes/admin/ajustes.php:174
@@ -346,7 +346,7 @@ msgid "Product page and cart"
 msgstr ""
 
 #: includes/admin/ajustes.php:343
-msgid "Not required: the obligation is met at shop level. They put the notice next to the decision to buy, which is one of the places the Commission's guidelines illustrate."
+msgid "Not needed once a shop-level placement is on. They put the notice next to the decision to buy, which is one of the places the Commission's guidelines illustrate."
 msgstr ""
 
 #: includes/admin/ajustes.php:346
@@ -453,7 +453,7 @@ msgid "Show a national note next to the notice"
 msgstr ""
 
 #: includes/admin/ajustes.php:459
-msgid "Leave it empty for the default, which depends on the country of your shop: the three years of Article 120.1 TRLGDCU in Spain, the three years of Decree-Law 84/2021 in Portugal, or the three years to claim of the Swedish Consumer Sales Act."
+msgid "Leave it empty for the default, which depends on the country of your shop: the three years of Article 120.1 TRLGDCU in Spain, the three years of Article 12 of Decree-Law 84/2021 in Portugal, or the three years the seller answers for under the Swedish Consumer Sales Act."
 msgstr ""
 
 #: includes/admin/ajustes.php:464
@@ -530,39 +530,39 @@ msgstr ""
 msgid "Donate"
 msgstr ""
 
-#: includes/admin/funciones-apg.php:211
+#: includes/admin/funciones-apg.php:218
 msgid "In Portugal the legal guarantee on goods is three years from delivery, longer than the two-year European minimum stated in the notice."
 msgstr ""
 
-#: includes/admin/funciones-apg.php:214
-msgid "In Sweden you can claim a lack of conformity for three years from delivery, longer than the two-year European minimum stated in the notice."
+#: includes/admin/funciones-apg.php:221
+msgid "In Sweden the seller answers for a lack of conformity for three years from delivery, longer than the two-year European minimum stated in the notice."
 msgstr ""
 
-#: includes/admin/funciones-apg.php:219
+#: includes/admin/funciones-apg.php:224
 msgid "In Spain the legal guarantee on new goods is three years from delivery, longer than the two-year European minimum stated in the notice."
 msgstr ""
 
-#: includes/admin/funciones-apg.php:240
+#: includes/admin/funciones-apg.php:254
 msgid "Every item we sell is covered by the legal guarantee of conformity. If what you receive does not match its description, or does not work as it should, you are entitled to have it repaired or replaced free of charge, and where that is not possible, to a price reduction or a refund."
 msgstr ""
 
-#: includes/admin/funciones-apg.php:244
-msgid "The guarantee runs for three years from delivery on new goods, as Article 120.1 of the Spanish consumer act establishes. On second-hand goods the period is the one agreed at the time of sale, and never less than one year."
+#: includes/admin/funciones-apg.php:258
+msgid "The guarantee runs for three years from delivery on new goods, as Article 120.1 of the Spanish consumer act establishes. On second-hand goods we may agree a shorter period at the time of sale, which can never be less than one year."
 msgstr ""
 
-#: includes/admin/funciones-apg.php:246
-msgid "You can claim the guarantee for three years from delivery, as the consumer law of this country establishes. On second-hand goods the period may be shorter where the law allows it."
+#: includes/admin/funciones-apg.php:260
+msgid "The guarantee runs for three years from delivery, as the consumer law of this country establishes. On second-hand goods the period may be shorter where the law allows it."
 msgstr ""
 
-#: includes/admin/funciones-apg.php:248
+#: includes/admin/funciones-apg.php:262
 msgid "The guarantee runs for at least two years from delivery. On second-hand goods the period may be shorter, and never less than one year."
 msgstr ""
 
-#: includes/admin/funciones-apg.php:251
+#: includes/admin/funciones-apg.php:265
 msgid "To claim it, write to us with your order number and a description of the problem, along with proof of purchase such as the receipt, the invoice or a bank statement. We will tell you how to proceed and cover the cost of returning the item when it has to come back to us."
 msgstr ""
 
-#: includes/admin/funciones-apg.php:252
+#: includes/admin/funciones-apg.php:266
 msgid "This legal guarantee applies on top of any commercial guarantee offered by us or by the producer, and is never replaced by it."
 msgstr ""
 
@@ -691,15 +691,15 @@ msgstr ""
 msgid "See it"
 msgstr ""
 
-#: includes/admin/pagina.php:208
+#: includes/admin/pagina.php:207
 msgid "The legal guarantee notice is not being shown anywhere."
 msgstr ""
 
-#: includes/admin/pagina.php:209
-msgid "Article 22a requires it to be displayed at shop level. Turn on the floating button, the menu or the footer, or place it yourself with the shortcode."
+#: includes/admin/pagina.php:208
+msgid "The Commission's practical guidelines place it as a general reminder on the website of the seller. Turn on the floating button, the menu or the footer, or place it yourself with the shortcode."
 msgstr ""
 
-#: includes/admin/pagina.php:213
+#: includes/admin/pagina.php:212
 #: includes/clases/salud.php:58
 msgid "Open the settings"
 msgstr ""
@@ -768,7 +768,7 @@ msgid "The notice"
 msgstr ""
 
 #: includes/clases/class-apg-guarantee-help.php:101
-msgid "Article 22a of Directive 2011/83/EU has required every shop selling goods to consumers to display the official EU notice on the legal guarantee of conformity since 27 September 2026. Commission Implementing Regulation (EU) 2025/1960 fixes its design and its content."
+msgid "Article 22a of Directive 2011/83/EU, added by Directive (EU) 2024/825, has the Member States require shops selling goods to consumers to display the official EU notice on the legal guarantee of conformity, and their national provisions apply from 27 September 2026. Commission Implementing Regulation (EU) 2025/1960, directly applicable from that same date, fixes its design and its content. Whether it is already enforceable, and how, is a matter of your own national law."
 msgstr ""
 
 #: includes/clases/class-apg-guarantee-help.php:102
@@ -801,11 +801,11 @@ msgid "Where it is shown"
 msgstr ""
 
 #: includes/clases/class-apg-guarantee-help.php:112
-msgid "The obligation is to display the notice at shop level, so one placement reaching every page is enough. Switch them all off and the plugin warns you on the dashboard, because then the notice is not reaching anybody."
+msgid "The guidelines place the notice at shop level, so one placement reaching every page is enough. Switch them all off and the plugin warns you on the dashboard, because then the notice is not reaching anybody."
 msgstr ""
 
 #: includes/clases/class-apg-guarantee-help.php:113
-msgid "floats over every page of the shop, in any of six positions. On out of the box, at the bottom right, and on its own it satisfies the obligation."
+msgid "floats over every page of the shop, in any of six positions. On out of the box, at the bottom right, and on its own it covers the shop-level reminder."
 msgstr ""
 
 #: includes/clases/class-apg-guarantee-help.php:114
@@ -869,7 +869,7 @@ msgid "leaves a private note on each order saying how and in which language the 
 msgstr ""
 
 #: includes/clases/class-apg-guarantee-help.php:147
-msgid "Neither is required, since the obligation is met at shop level. They put the notice next to the decision to buy, which is one of the places the Commission's guidelines illustrate. Both are off out of the box."
+msgid "Neither is needed once a shop-level placement is on. They put the notice next to the decision to buy, which is one of the places the Commission's guidelines illustrate. Both are off out of the box."
 msgstr ""
 
 #: includes/clases/class-apg-guarantee-help.php:148
@@ -929,7 +929,7 @@ msgid "the official notice says \"minimum two years\" because that is the Europe
 msgstr ""
 
 #: includes/clases/class-apg-guarantee-help.php:177
-msgid "the text of that note. Empty, it states the three years of Article 120.1 TRLGDCU in Spain, the three years of Decree-Law 84/2021 in Portugal or the three years to claim of the Swedish Consumer Sales Act, and it arrives switched on when the shop sells from one of those three countries. The country is read from your WooCommerce base location, never guessed from the language."
+msgid "the text of that note. Empty, it states the three years of Article 120.1 TRLGDCU in Spain, the three years of Article 12 of Decree-Law 84/2021 in Portugal or the three years the seller answers for under the Swedish Consumer Sales Act, and it arrives switched on when the shop sells from one of those three countries. The country is read from your WooCommerce base location, never guessed from the language."
 msgstr ""
 
 #: includes/clases/class-apg-guarantee-help.php:178
@@ -979,26 +979,26 @@ msgid "Under EU law the goods you have bought are covered by a legal guarantee o
 msgstr ""
 
 #: includes/clases/facturas.php:112
-#: includes/clases/garan-tienda.php:142
-#: includes/clases/garan-tienda.php:324
+#: includes/clases/garan-tienda.php:144
+#: includes/clases/garan-tienda.php:326
 #: includes/clases/garan.php:642
 msgid "Commercial guarantee of durability"
 msgstr ""
 
 #. translators: %s: duration in years, e.g. 5 or 2,5.
-#: includes/clases/garan-tienda.php:162
+#: includes/clases/garan-tienda.php:164
 #, php-format
 msgid "%s years, EU GARAN label"
 msgstr ""
 
 #. translators: 1: duration in years, e.g. 5 or 2,5. 2: producer.
-#: includes/clases/garan-tienda.php:166
+#: includes/clases/garan-tienda.php:168
 #, php-format
 msgid "%1$s years from %2$s, EU GARAN label"
 msgstr ""
 
-#: includes/clases/garan-tienda.php:215
-#: includes/clases/garan-tienda.php:357
+#: includes/clases/garan-tienda.php:217
+#: includes/clases/garan-tienda.php:359
 msgid "Commercial guarantee of durability offered by the producer"
 msgstr ""
 
@@ -1103,7 +1103,7 @@ msgid "The EU legal guarantee notice is not shown anywhere on the shop"
 msgstr ""
 
 #: includes/clases/salud.php:74
-msgid "Article 22a of Directive 2011/83/EU requires the notice to be displayed at shop level, and every placement of the plugin is switched off. Turn on the floating button, the menu or the footer, or place it yourself with the shortcode or the block."
+msgid "The Commission's practical guidelines place the notice as a general reminder on the website of the seller, and every placement of the plugin is switched off. Turn on the floating button, the menu or the footer, or place it yourself with the shortcode or the block."
 msgstr ""
 
 #: includes/clases/salud.php:84

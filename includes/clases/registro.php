@@ -2,8 +2,8 @@
 /**
  * Leaves a record on each order of what the customer was shown.
  *
- * Showing the notice is the obligation; being able to say afterwards that it
- * was shown is what a merchant needs when a customer or an authority asks. A
+ * Showing the notice is one thing; being able to say afterwards that it was
+ * shown is what a merchant needs when a customer or an authority asks. A
  * private note on the order is where WooCommerce keeps that kind of fact, it
  * travels with the order and it costs one row.
  *

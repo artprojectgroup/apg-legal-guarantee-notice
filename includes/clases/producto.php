@@ -2,7 +2,7 @@
 /**
  * Places the notice on the product page and in the cart.
  *
- * Neither is required: the obligation is met at shop level. They are there for
+ * Neither is needed once a shop-level placement is on. They are there for
  * a merchant who wants the notice next to the decision to buy, which is where
  * part of the German doctrine wants it, and where the Commission's guidelines
  * illustrate it too ("on the product catalogue page").

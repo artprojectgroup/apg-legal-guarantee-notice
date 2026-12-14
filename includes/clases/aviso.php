@@ -3,9 +3,10 @@
  * Resolves which official notice to show and where it lives.
  *
  * The notice is not something this plugin writes. Commission Implementing
- * Regulation (EU) 2025/1960 fixes its design and content, and the Commission's
- * practical guidelines say it must not be distorted or cropped, so the plugin
- * ships the Commission's own files and serves them untouched.
+ * Regulation (EU) 2025/1960 fixes its design and content, and note 1 of its
+ * Annex I is categorical: «None of the elements of the harmonised notice can be
+ * edited». So the plugin ships the Commission's own files and serves them
+ * untouched.
  *
  * They travel gzipped only to keep the plugin small: gzip is lossless, so the
  * bytes that leave the server are the bytes the Commission published. There is
@@ -182,7 +183,7 @@ function apg_guarantee_notice_url( $language ) {
 /**
  * The Your Europe address behind the QR code of the notice, per language.
  *
- * The Commission's practical guidelines require a clickable link "to the same
+ * The Commission's practical guidelines ask for a clickable link "to the same
  * destination as the QR code" to be available alongside the notice. So the
  * address is the one the QR code of each official file actually encodes, read
  * off the files themselves, and not the short aliases listed in the guidelines:

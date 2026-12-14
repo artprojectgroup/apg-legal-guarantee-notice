@@ -98,7 +98,7 @@ class APG_Guarantee_Help {
 			'notice'    => array(
 				'title' => __( 'The notice', 'apg-legal-guarantee-notice' ),
 				'items' => array(
-					__( 'Article 22a of Directive 2011/83/EU has required every shop selling goods to consumers to display the official EU notice on the legal guarantee of conformity since 27 September 2026. Commission Implementing Regulation (EU) 2025/1960 fixes its design and its content.', 'apg-legal-guarantee-notice' ),
+					__( 'Article 22a of Directive 2011/83/EU, added by Directive (EU) 2024/825, has the Member States require shops selling goods to consumers to display the official EU notice on the legal guarantee of conformity, and their national provisions apply from 27 September 2026. Commission Implementing Regulation (EU) 2025/1960, directly applicable from that same date, fixes its design and its content. Whether it is already enforceable, and how, is a matter of your own national law.', 'apg-legal-guarantee-notice' ),
 					__( 'There is nothing to write and nothing to design here: the plugin ships the Commission\'s own files, in the 24 official EU languages, and serves them untouched. The notice cannot be edited, cropped or redrawn, and the plugin will not let you.', 'apg-legal-guarantee-notice' ),
 					__( 'The language follows the visitor', 'apg-legal-guarantee-notice' ) => __( 'not the site. A shop read in German serves the German notice. Catalan, Basque and Galician fall back on the Spanish notice rather than the English one.', 'apg-legal-guarantee-notice' ),
 					__( 'Preview it', 'apg-legal-guarantee-notice' )                      => __( 'opens the very notice a visitor would see right now, in the language named beside it.', 'apg-legal-guarantee-notice' ),
@@ -109,8 +109,8 @@ class APG_Guarantee_Help {
 			'where'     => array(
 				'title' => __( 'Where it is shown', 'apg-legal-guarantee-notice' ),
 				'items' => array(
-					__( 'The obligation is to display the notice at shop level, so one placement reaching every page is enough. Switch them all off and the plugin warns you on the dashboard, because then the notice is not reaching anybody.', 'apg-legal-guarantee-notice' ),
-					__( 'Floating button', 'apg-legal-guarantee-notice' ) => __( 'floats over every page of the shop, in any of six positions. On out of the box, at the bottom right, and on its own it satisfies the obligation.', 'apg-legal-guarantee-notice' ),
+					__( 'The guidelines place the notice at shop level, so one placement reaching every page is enough. Switch them all off and the plugin warns you on the dashboard, because then the notice is not reaching anybody.', 'apg-legal-guarantee-notice' ),
+					__( 'Floating button', 'apg-legal-guarantee-notice' ) => __( 'floats over every page of the shop, in any of six positions. On out of the box, at the bottom right, and on its own it covers the shop-level reminder.', 'apg-legal-guarantee-notice' ),
 					__( 'Menu', 'apg-legal-guarantee-notice' )            => __( 'added as the last item of the menu you choose. With a page chosen below it is an ordinary link, which is what a theme knows how to style; with no page it opens the modal instead.', 'apg-legal-guarantee-notice' ),
 					__( 'Site footer', 'apg-legal-guarantee-notice' )     => __( 'adds it to the footer of every page, wherever your theme prints the footer.', 'apg-legal-guarantee-notice' ),
 				),
@@ -144,7 +144,7 @@ class APG_Guarantee_Help {
 			'product'   => array(
 				'title' => __( 'Product page and cart', 'apg-legal-guarantee-notice' ),
 				'items' => array(
-					__( 'Neither is required, since the obligation is met at shop level. They put the notice next to the decision to buy, which is one of the places the Commission\'s guidelines illustrate. Both are off out of the box.', 'apg-legal-guarantee-notice' ),
+					__( 'Neither is needed once a shop-level placement is on. They put the notice next to the decision to buy, which is one of the places the Commission\'s guidelines illustrate. Both are off out of the box.', 'apg-legal-guarantee-notice' ),
 					__( 'Product page', 'apg-legal-guarantee-notice' ) => __( 'under the add-to-cart button, as the sentence that opens the notice or as the whole notice. It works with classic themes and with block themes.', 'apg-legal-guarantee-notice' ),
 					__( 'Cart', 'apg-legal-guarantee-notice' )         => __( 'under the cart totals, in the classic cart and after the Cart block.', 'apg-legal-guarantee-notice' ),
 				),
@@ -174,7 +174,7 @@ class APG_Guarantee_Help {
 					__( 'The notice is the Commission\'s and cannot be touched. These two texts are yours: the line that opens it and the national note printed beside it.', 'apg-legal-guarantee-notice' ),
 					__( 'Wording that opens it', 'apg-legal-guarantee-notice' )     => __( 'used by every placement, and the title of the modal. Leave it empty for the default wording.', 'apg-legal-guarantee-notice' ),
 					__( 'Show the note', 'apg-legal-guarantee-notice' )             => __( 'the official notice says "minimum two years" because that is the European floor and the file may not be edited. Where your own country grants longer, this is how you tell the customer, next to the notice and never inside it.', 'apg-legal-guarantee-notice' ),
-					__( 'Wording', 'apg-legal-guarantee-notice' )                   => __( 'the text of that note. Empty, it states the three years of Article 120.1 TRLGDCU in Spain, the three years of Decree-Law 84/2021 in Portugal or the three years to claim of the Swedish Consumer Sales Act, and it arrives switched on when the shop sells from one of those three countries. The country is read from your WooCommerce base location, never guessed from the language.', 'apg-legal-guarantee-notice' ),
+					__( 'Wording', 'apg-legal-guarantee-notice' )                   => __( 'the text of that note. Empty, it states the three years of Article 120.1 TRLGDCU in Spain, the three years of Article 12 of Decree-Law 84/2021 in Portugal or the three years the seller answers for under the Swedish Consumer Sales Act, and it arrives switched on when the shop sells from one of those three countries. The country is read from your WooCommerce base location, never guessed from the language.', 'apg-legal-guarantee-notice' ),
 					__( 'Terms and conditions page', 'apg-legal-guarantee-notice' )  => __( 'linked from the national note, and the page the menu item points at. Defaults to the Terms and conditions page of WooCommerce, which is not the same thing as the privacy policy page.', 'apg-legal-guarantee-notice' ),
 					__( 'Create the page', 'apg-legal-guarantee-notice' )           => __( 'creates a published page holding the official notice and your guarantee terms, and selects it here. Uninstalling the plugin never deletes it: it is your content.', 'apg-legal-guarantee-notice' ),
 				),

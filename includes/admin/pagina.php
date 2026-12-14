@@ -158,8 +158,8 @@ function apg_guarantee_admin_notice() {
 /**
  * Whether the notice reaches the shop at all.
  *
- * Every placement can be switched off, and a shop with all of them off has a
- * plugin installed and an obligation unmet. That is worth saying out loud
+ * Every placement can be switched off, and a shop with all of them off has the
+ * plugin installed and the notice reaching nobody. That is worth saying out loud
  * rather than leaving the merchant to notice it themselves.
  *
  * @return bool
@@ -189,9 +189,8 @@ function apg_guarantee_is_shown_anywhere() {
 /**
  * Warns when the notice would not appear anywhere on the shop.
  *
- * Only the checkout being on is not enough: the obligation is to display the
- * notice at shop level, and a visitor who never reaches the checkout would
- * never see it.
+ * Only the checkout being on is not enough: the guidelines place the notice at
+ * shop level, and a visitor who never reaches the checkout would never see it.
  *
  * @return void
  */
@@ -206,7 +205,7 @@ function apg_guarantee_missing_placement_notice() {
 		'<div class="notice notice-warning%1$s"><p><strong>%2$s</strong> %3$s%4$s</p></div>',
 		$own ? '' : ' is-dismissible',
 		esc_html__( 'The legal guarantee notice is not being shown anywhere.', 'apg-legal-guarantee-notice' ),
-		esc_html__( 'Article 22a requires it to be displayed at shop level. Turn on the floating button, the menu or the footer, or place it yourself with the shortcode.', 'apg-legal-guarantee-notice' ),
+		esc_html__( 'The Commission\'s practical guidelines place it as a general reminder on the website of the seller. Turn on the floating button, the menu or the footer, or place it yourself with the shortcode.', 'apg-legal-guarantee-notice' ),
 		$own ? '' : sprintf(
 			' <a href="%1$s">%2$s</a>',
 			esc_url( admin_url( ( apg_guarantee_con_woocommerce() ? 'admin.php' : 'options-general.php' ) . '?page=apg-legal-guarantee-notice' ) ),

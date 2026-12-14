@@ -11,7 +11,7 @@ Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
 
-Stable tag: 0.5.1
+Stable tag: 0.5.2
 
 WC requires at least: 7.0
 
@@ -20,11 +20,11 @@ License: GNU General Public License v3 or later
 
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
-Muestra el aviso oficial de la UE sobre la garantía legal de conformidad, obligatorio desde el 27 de septiembre de 2026, en los 24 idiomas oficiales de la UE.
+Muestra el aviso oficial de la UE sobre la garantía legal de conformidad en los 24 idiomas oficiales de la UE, tal y como lo publica la Comisión Europea.
 
 ## Descripción
 
-Desde el **27 de septiembre de 2026**, el artículo 22 bis de la Directiva 2011/83/UE obliga a toda tienda que venda bienes a consumidores a mostrar de forma destacada el **aviso armonizado oficial de la UE sobre la garantía legal de conformidad**. El Reglamento de Ejecución (UE) 2025/1960 fija su diseño y su contenido, y el aviso no se puede editar, recortar ni redibujar.
+El artículo 22 bis de la Directiva 2011/83/UE, que añadió la Directiva (UE) 2024/825, obliga a los Estados miembros a exigir a las tiendas que venden bienes a consumidores que muestren de forma destacada el **aviso armonizado oficial de la UE sobre la garantía legal de conformidad**, y sus disposiciones nacionales se aplican desde el **27 de septiembre de 2026**. El Reglamento de Ejecución (UE) 2025/1960, directamente aplicable en todos los Estados miembros desde esa misma fecha, fija su diseño y su contenido, y ninguno de sus elementos se puede editar, recortar ni redibujar.
 
 **APG Aviso de Garantía Legal** incluye el aviso tal como lo publica la Comisión Europea, en los 24 idiomas oficiales de la UE, y le muestra a cada visitante el suyo. No hay nada que diseñar ni nada que redactar.
 
@@ -42,7 +42,7 @@ Desde el **27 de septiembre de 2026**, el artículo 22 bis de la Directiva 2011/
 - Cada colocación elige su estilo —texto, icono y texto, o solo icono— y sus colores, colores al pasar el ratón y tamaño de letra, todos partiendo de "heredar del tema".
 - En los correos de pedido al cliente, que es lo que piden también las guías, con el PDF oficial adjunto en el idioma del cliente.
 - El enlace clicable a Your Europe que debe acompañar al aviso, en el idioma que toca.
-- Una nota nacional junto al aviso para los tres años de garantía legal de España y Portugal y los tres años para reclamar de Suecia, que el aviso europeo no puede indicar por no ser editable.
+- Una nota nacional junto al aviso para los tres años de garantía legal de España y Portugal y los tres años de los que responde el vendedor en Suecia, que el aviso europeo no puede indicar por no ser editable.
 - Tus propias condiciones de garantía, con un texto de partida que editas, y un botón que crea una página con ambas cosas y la selecciona como tu página de condiciones.
 - Shortcodes `[apg_guarantee_notice]`, `[apg_guarantee_terms]` y `[apg_guarantee_button]`, los mismos tres como bloques y un bloque de la etiqueta GARAN para la plantilla de producto.
 - Un recordatorio de la garantía legal y la etiqueta GARAN de cada línea en las facturas PDF de PDF Invoices & Packing Slips for WooCommerce.
@@ -80,7 +80,7 @@ Y puedes probarlo ya en la [demo](https://demos.artprojectgroup.es/apg-legal-gua
 - Buscar **APG Legal Guarantee Notice** en el buscador disponible en _Plugins -> Añadir nuevo_ y pulsar el botón _Instalar ahora_.
 
 2. Activar el plugin a través del menú _Plugins_.
-3. El botón flotante aparece desde ese momento, y por sí solo ya cumple la obligación. Revisa _WooCommerce -> Garantía legal_ para moverlo, cambiarle el aspecto o colocarlo en otro sitio.
+3. El botón flotante aparece desde ese momento, y por sí solo ya cubre el recordatorio general en el sitio web del vendedor. Revisa _WooCommerce -> Garantía legal_ para moverlo, cambiarle el aspecto o colocarlo en otro sitio.
 
 ## Preguntas frecuentes
 
@@ -88,13 +88,17 @@ Y puedes probarlo ya en la [demo](https://demos.artprojectgroup.es/apg-legal-gua
 
 No. Al activar el plugin queda un botón flotante en todas las páginas de tu tienda, que es el "recordatorio general en el sitio web del vendedor" que describen las guías prácticas de la Comisión, a nivel de tienda. Finalizar compra y el correo de pedido vienen activados también porque las guías ilustran ambos. Si desactivas todas las colocaciones, el plugin te avisa en el escritorio.
 
+### ¿Es obligatorio en mi país?
+
+Su diseño sí, en todas partes: el Reglamento de Ejecución (UE) 2025/1960 se aplica directamente en todos los Estados miembros desde el 27 de septiembre de 2026, así que el aviso y la etiqueta GARAN son iguales en los 27. La obligación de mostrarlos es otra cosa, porque el artículo 22 bis de la Directiva 2011/83/UE va dirigido a los Estados miembros y cada uno lo lleva a su propia ley. Alemania ya lo ha hecho, en el artículo 246a, apartado 1.1, número 11 de la EGBGB, que remite directamente al anexo I del Reglamento. España, Portugal y Suecia no habían comunicado ninguna medida de transposición en diciembre de 2026, y en España está en el anteproyecto de Ley de Consumo Sostenible, que lo situaría en los artículos 59 bis, 60.2 y 97.1 del TRLGDCU. Comprueba cómo está tu país el día que leas esto, porque esto es informativo y no es asesoramiento jurídico.
+
 ### ¿Puedo editar el aviso, traducirlo por mi cuenta o recortarlo?
 
-No, y el plugin no te va a dejar. El Reglamento de Ejecución (UE) 2025/1960 fija su diseño y su contenido, y las guías dicen que no se puede distorsionar ni recortar. El plugin incluye los ficheros de la propia Comisión y los sirve byte a byte, tal y como salen de su paquete oficial.
+No, y el plugin no te va a dejar. El Reglamento de Ejecución (UE) 2025/1960 fija su diseño y su contenido, y la nota 1 de su anexo I no deja lugar a dudas: «No se puede editar ninguno de los elementos del aviso armonizado». Las guías de la Comisión añaden que tampoco se puede distorsionar ni recortar. El plugin incluye los ficheros de la propia Comisión y los sirve byte a byte, tal y como salen de su paquete oficial.
 
 ### Mi país concede una garantía más larga que los dos años del aviso.
 
-Para eso está la nota nacional. El aviso indica el mínimo europeo y no puede decir otra cosa, así que el plugin imprime tu texto nacional al lado, nunca dentro. En una tienda de España, Portugal o Suecia viene activada con el texto de ese país, y puedes cambiarlo y enlazarlo a tus condiciones. El país sale de la ubicación de la tienda en WooCommerce, nunca del idioma del sitio.
+Para eso está la nota nacional, y el propio artículo 22 bis.3 la da por hecha, porque el aviso lleva «una referencia general a la posibilidad de que la duración de la garantía legal de conformidad sea superior en virtud del Derecho nacional». El aviso indica el mínimo europeo y no puede decir otra cosa, así que el plugin imprime tu texto nacional al lado, nunca dentro. En una tienda de España, Portugal o Suecia viene activada con el texto de ese país, y puedes cambiarlo y enlazarlo a tus condiciones. El país sale de la ubicación de la tienda en WooCommerce, nunca del idioma del sitio.
 
 ### ¿Necesita JavaScript?
 
@@ -142,6 +146,12 @@ Para pintar tus condiciones para profesionales donde se ha ocultado el aviso, us
 No. Aquel es el artículo 11 bis, que añadió la Directiva (UE) 2023/2673, y lo cubre nuestro [APG Desistimiento para WooCommerce](https://wordpress.org/plugins/apg-withdrawal-for-woocommerce/). Este plugin cubre el artículo 22 bis, que es una obligación distinta. Puedes usar los dos a la vez.
 
 ## Changelog
+
+### 0.5.2
+- Las notas legales ya no presentan la Directiva como una obligación para la tienda: lo que cada tienda debe sale de la ley de su país, y lo que se aplica directamente es el Reglamento que fija el diseño del aviso.
+- La nota nacional de Suecia indica los tres años de los que responde el vendedor, en vez de tres años para reclamar, que no es lo que dice la ley sueca.
+- La nota nacional de un país añadido con el filtro queda en manos de la tienda, en vez de repetir el texto español.
+- Las condiciones de garantía por defecto ya no dan por hecho un plazo menor pactado en los bienes de segunda mano en España.
 
 ### 0.5.1
 - Seguridad: los mensajes de error de EU GARAN en la pantalla del producto muestran lo tecleado como texto sin formato.

@@ -130,7 +130,7 @@ function apg_guarantee_pantalla_ajustes() {
 		<h2><?php esc_html_e( 'APG Legal Guarantee Notice Options.', 'apg-legal-guarantee-notice' ); ?></h2>
 		<h3><a href="<?php echo esc_url( $datos['plugin_url'] ); ?>" title="Art Project Group"><?php echo esc_html( $datos['plugin'] ); ?></a></h3>
 		<p>
-			<?php esc_html_e( 'Article 22a of Directive 2011/83/EU has required every shop selling goods to display the official EU notice on the legal guarantee of conformity since 27 September 2026. The plugin ships the notice exactly as the European Commission publishes it, in the 24 official EU languages, and serves the one that matches each visitor.', 'apg-legal-guarantee-notice' ); ?>
+			<?php esc_html_e( 'Article 22a of Directive 2011/83/EU, added by Directive (EU) 2024/825, has the Member States require shops selling goods to display the official EU notice on the legal guarantee of conformity, and their national provisions apply from 27 September 2026. Commission Implementing Regulation (EU) 2025/1960, directly applicable from that same date, fixes its design and its content. The plugin ships the notice exactly as the European Commission publishes it, in the 24 official EU languages, and serves the one that matches each visitor.', 'apg-legal-guarantee-notice' ); ?>
 		</p>
 		<?php require plugin_dir_path( apg_guarantee_DIRECCION ) . 'includes/cuadro-informacion.php'; ?>
 		<div class="cabecera">
@@ -168,7 +168,7 @@ function apg_guarantee_pantalla_ajustes() {
 			<?php settings_fields( 'apg_guarantee_settings_group' ); ?>
 
 			<h3><?php esc_html_e( 'Floating button', 'apg-legal-guarantee-notice' ); ?></h3>
-			<p><?php esc_html_e( 'Floats over the page wherever you choose, on every page of the shop. On its own this satisfies the obligation: the Commission describes the notice as a general reminder placed on the seller\'s website, at shop level rather than per product.', 'apg-legal-guarantee-notice' ); ?></p>
+			<p><?php esc_html_e( 'Floats over the page wherever you choose, on every page of the shop. On its own it covers the general reminder the Commission describes: the notice placed on the seller\'s website, at shop level rather than per product.', 'apg-legal-guarantee-notice' ); ?></p>
 			<table class="form-table apg-table" role="presentation">
 				<tr>
 					<th scope="row"><?php esc_html_e( 'Position', 'apg-legal-guarantee-notice' ); ?></th>
@@ -340,7 +340,7 @@ function apg_guarantee_pantalla_ajustes() {
 			</table>
 
 			<h3><?php esc_html_e( 'Product page and cart', 'apg-legal-guarantee-notice' ); ?></h3>
-			<p><?php esc_html_e( 'Not required: the obligation is met at shop level. They put the notice next to the decision to buy, which is one of the places the Commission\'s guidelines illustrate.', 'apg-legal-guarantee-notice' ); ?></p>
+			<p><?php esc_html_e( 'Not needed once a shop-level placement is on. They put the notice next to the decision to buy, which is one of the places the Commission\'s guidelines illustrate.', 'apg-legal-guarantee-notice' ); ?></p>
 			<table class="form-table apg-table" role="presentation">
 				<tr>
 					<th scope="row"><?php esc_html_e( 'Product page', 'apg-legal-guarantee-notice' ); ?></th>
@@ -456,7 +456,7 @@ function apg_guarantee_pantalla_ajustes() {
 					</th>
 					<td>
 						<textarea class="large-text" rows="3" id="apg_guarantee_national_note_text" name="apg_guarantee_settings[national_note_text]" placeholder="<?php echo esc_attr( apg_guarantee_default_national_note() ); ?>"><?php echo esc_textarea( $settings['national_note_text'] ); ?></textarea>
-						<p class="description"><?php esc_html_e( 'Leave it empty for the default, which depends on the country of your shop: the three years of Article 120.1 TRLGDCU in Spain, the three years of Decree-Law 84/2021 in Portugal, or the three years to claim of the Swedish Consumer Sales Act.', 'apg-legal-guarantee-notice' ); ?></p>
+						<p class="description"><?php esc_html_e( 'Leave it empty for the default, which depends on the country of your shop: the three years of Article 120.1 TRLGDCU in Spain, the three years of Article 12 of Decree-Law 84/2021 in Portugal, or the three years the seller answers for under the Swedish Consumer Sales Act.', 'apg-legal-guarantee-notice' ); ?></p>
 					</td>
 				</tr>
 				<tr>
