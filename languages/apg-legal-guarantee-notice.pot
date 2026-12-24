@@ -2,14 +2,14 @@
 # This file is distributed under the GNU General Public License v3 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: APG Legal Guarantee Notice 0.5.2\n"
+"Project-Id-Version: APG Legal Guarantee Notice 0.6.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/apg-legal-guarantee-notice\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-14T11:36:01+00:00\n"
+"POT-Creation-Date: 2026-12-24T10:53:45+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: apg-legal-guarantee-notice\n"
@@ -40,17 +40,17 @@ msgstr ""
 msgid "https://artprojectgroup.es/"
 msgstr ""
 
-#: apg-legal-guarantee-notice.php:153
+#: apg-legal-guarantee-notice.php:154
 #: includes/clases/bloques.php:83
 msgid "Legal guarantee notice"
 msgstr ""
 
-#: apg-legal-guarantee-notice.php:154
+#: apg-legal-guarantee-notice.php:155
 #: includes/admin/pagina.php:64
 msgid "Legal guarantee"
 msgstr ""
 
-#: apg-legal-guarantee-notice.php:216
+#: apg-legal-guarantee-notice.php:217
 msgid "Settings"
 msgstr ""
 
@@ -103,7 +103,7 @@ msgstr ""
 
 #: includes/admin/ajustes.php:86
 #: includes/admin/ajustes.php:510
-#: includes/clases/class-apg-guarantee-help.php:187
+#: includes/clases/class-apg-guarantee-help.php:188
 msgid "Text"
 msgstr ""
 
@@ -280,7 +280,7 @@ msgid "Checkout and emails"
 msgstr ""
 
 #: includes/admin/ajustes.php:285
-#: includes/clases/class-apg-guarantee-help.php:136
+#: includes/clases/class-apg-guarantee-help.php:137
 msgid "Checkout"
 msgstr ""
 
@@ -289,7 +289,7 @@ msgid "Show it above the place-order button"
 msgstr ""
 
 #: includes/admin/ajustes.php:294
-#: includes/clases/class-apg-guarantee-help.php:137
+#: includes/clases/class-apg-guarantee-help.php:138
 msgid "How it is shown"
 msgstr ""
 
@@ -302,7 +302,7 @@ msgid "For the sentence; the whole notice is the Commission's image and has no l
 msgstr ""
 
 #: includes/admin/ajustes.php:311
-#: includes/clases/class-apg-guarantee-help.php:138
+#: includes/clases/class-apg-guarantee-help.php:139
 msgid "Order email"
 msgstr ""
 
@@ -315,7 +315,7 @@ msgid "The notice goes in as an image, since an email client cannot open a modal
 msgstr ""
 
 #: includes/admin/ajustes.php:321
-#: includes/clases/class-apg-guarantee-help.php:139
+#: includes/clases/class-apg-guarantee-help.php:140
 msgid "Only with goods"
 msgstr ""
 
@@ -328,7 +328,7 @@ msgid "The legal guarantee of the notice covers goods. A course, a subscription 
 msgstr ""
 
 #: includes/admin/ajustes.php:331
-#: includes/clases/class-apg-guarantee-help.php:140
+#: includes/clases/class-apg-guarantee-help.php:141
 msgid "Record on the order"
 msgstr ""
 
@@ -341,7 +341,7 @@ msgid "How and in which language the notice was shown at the checkout, the EU GA
 msgstr ""
 
 #: includes/admin/ajustes.php:342
-#: includes/clases/class-apg-guarantee-help.php:145
+#: includes/clases/class-apg-guarantee-help.php:146
 msgid "Product page and cart"
 msgstr ""
 
@@ -350,7 +350,7 @@ msgid "Not needed once a shop-level placement is on. They put the notice next to
 msgstr ""
 
 #: includes/admin/ajustes.php:346
-#: includes/clases/class-apg-guarantee-help.php:148
+#: includes/clases/class-apg-guarantee-help.php:149
 msgid "Product page"
 msgstr ""
 
@@ -359,7 +359,7 @@ msgid "Under the add-to-cart button."
 msgstr ""
 
 #: includes/admin/ajustes.php:362
-#: includes/clases/class-apg-guarantee-help.php:149
+#: includes/clases/class-apg-guarantee-help.php:150
 msgid "Cart"
 msgstr ""
 
@@ -369,7 +369,7 @@ msgstr ""
 
 #: includes/admin/ajustes.php:379
 #: includes/clases/bloques.php:133
-#: includes/clases/class-apg-guarantee-help.php:154
+#: includes/clases/class-apg-guarantee-help.php:155
 #: includes/clases/salud.php:29
 msgid "EU GARAN label"
 msgstr ""
@@ -395,7 +395,7 @@ msgid "Before the place-order button it is always the nested label, one per prod
 msgstr ""
 
 #: includes/admin/ajustes.php:402
-#: includes/clases/class-apg-guarantee-help.php:165
+#: includes/clases/class-apg-guarantee-help.php:166
 msgid "PDF invoices"
 msgstr ""
 
@@ -418,12 +418,12 @@ msgstr ""
 #: includes/admin/ajustes.php:423
 #: includes/admin/ajustes.php:455
 #: includes/clases/bloques.php:37
-#: includes/clases/class-apg-guarantee-help.php:177
+#: includes/clases/class-apg-guarantee-help.php:178
 msgid "Wording"
 msgstr ""
 
 #: includes/admin/ajustes.php:427
-#: includes/clases/class-apg-guarantee-help.php:175
+#: includes/clases/class-apg-guarantee-help.php:176
 msgid "Wording that opens it"
 msgstr ""
 
@@ -444,7 +444,7 @@ msgid "The official notice says \"minimum two years\" because that is the Europe
 msgstr ""
 
 #: includes/admin/ajustes.php:445
-#: includes/clases/class-apg-guarantee-help.php:176
+#: includes/clases/class-apg-guarantee-help.php:177
 msgid "Show the note"
 msgstr ""
 
@@ -457,7 +457,7 @@ msgid "Leave it empty for the default, which depends on the country of your shop
 msgstr ""
 
 #: includes/admin/ajustes.php:464
-#: includes/clases/class-apg-guarantee-help.php:178
+#: includes/clases/class-apg-guarantee-help.php:179
 msgid "Terms and conditions page"
 msgstr ""
 
@@ -471,7 +471,7 @@ msgid "Linked from the national note, and the page the menu item points at. Defa
 msgstr ""
 
 #: includes/admin/ajustes.php:505
-#: includes/clases/class-apg-guarantee-help.php:184
+#: includes/clases/class-apg-guarantee-help.php:185
 msgid "Your guarantee terms"
 msgstr ""
 
@@ -604,7 +604,7 @@ msgstr ""
 
 #: includes/admin/garan-producto.php:88
 #: includes/admin/garan-producto.php:337
-#: includes/clases/class-apg-guarantee-help.php:158
+#: includes/clases/class-apg-guarantee-help.php:159
 msgid "Label from the producer"
 msgstr ""
 
@@ -659,7 +659,7 @@ msgid "Use this image"
 msgstr ""
 
 #: includes/admin/pagina.php:36
-#: includes/clases/class-apg-guarantee-help.php:179
+#: includes/clases/class-apg-guarantee-help.php:180
 msgid "Create the page"
 msgstr ""
 
@@ -796,7 +796,7 @@ msgid "in a modal, the pattern the Commission's guidelines illustrate, built wit
 msgstr ""
 
 #: includes/clases/class-apg-guarantee-help.php:110
-#: includes/clases/class-apg-guarantee-help.php:160
+#: includes/clases/class-apg-guarantee-help.php:161
 msgid "Where it is shown"
 msgstr ""
 
@@ -849,122 +849,126 @@ msgid "Both of these are WooCommerce's: without it there is no checkout to print
 msgstr ""
 
 #: includes/clases/class-apg-guarantee-help.php:136
-msgid "shows it above the place-order button of the classic checkout, and under the form when the shop uses the Checkout block, where it is outside the React root and survives. The Commission's guidelines ask for the checkout page, prominently, not a precise spot."
+msgid "An order can reach the payment page without any checkout ever opening: one written from the dashboard, or one placed by an AI assistant over the Universal Commerce Protocol. The notice is then shown on that page, above the pay button, with the wording and the appearance you chose for the checkout, and the record on the order says why the checkout did not show it."
 msgstr ""
 
 #: includes/clases/class-apg-guarantee-help.php:137
-msgid "a sentence that opens the notice on the first click, as the Commission's guidelines illustrate, or the whole notice with nothing to click. Part of the German doctrine reads the law as asking for the second at the checkout; if you sell in Germany or Austria, or prefer to be on the safe side, choose it. The image links to itself, so it can be opened at full size from a narrow column."
+msgid "shows it above the place-order button of the classic checkout, and under the form when the shop uses the Checkout block, where it is outside the React root and survives. The Commission's guidelines ask for the checkout page, prominently, not a precise spot."
 msgstr ""
 
 #: includes/clases/class-apg-guarantee-help.php:138
-msgid "includes the notice in the emails the customer receives, as an image, since an email client cannot open a modal, and attaches the Commission's official PDF in the customer's language. Your own copies of the emails are left alone."
+msgid "a sentence that opens the notice on the first click, as the Commission's guidelines illustrate, or the whole notice with nothing to click. Part of the German doctrine reads the law as asking for the second at the checkout; if you sell in Germany or Austria, or prefer to be on the safe side, choose it. The image links to itself, so it can be opened at full size from a narrow column."
 msgstr ""
 
 #: includes/clases/class-apg-guarantee-help.php:139
-msgid "leaves the notice out of purchases made only of virtual products, since its legal guarantee covers goods. Applies to the checkout, the cart, the product page, the order email and the invoice. The floating button, the menu and the footer remind the whole shop and stay where they are."
+msgid "includes the notice in the emails the customer receives, as an image, since an email client cannot open a modal, and attaches the Commission's official PDF in the customer's language. Your own copies of the emails are left alone."
 msgstr ""
 
 #: includes/clases/class-apg-guarantee-help.php:140
-msgid "leaves a private note on each order saying how and in which language the notice was shown at the checkout, which EU GARAN labels were shown, and the first email that carried the official PDF. It is your proof if a customer or an authority ever asks."
+msgid "leaves the notice out of purchases made only of virtual products, since its legal guarantee covers goods. Applies to the checkout, the cart, the product page, the order email and the invoice. The floating button, the menu and the footer remind the whole shop and stay where they are."
 msgstr ""
 
-#: includes/clases/class-apg-guarantee-help.php:147
-msgid "Neither is needed once a shop-level placement is on. They put the notice next to the decision to buy, which is one of the places the Commission's guidelines illustrate. Both are off out of the box."
+#: includes/clases/class-apg-guarantee-help.php:141
+msgid "leaves a private note on each order saying how and in which language the notice was shown, at the checkout or on the payment page, which EU GARAN labels were shown, and the first email that carried the official PDF. It is your proof if a customer or an authority ever asks."
 msgstr ""
 
 #: includes/clases/class-apg-guarantee-help.php:148
-msgid "under the add-to-cart button, as the sentence that opens the notice or as the whole notice. It works with classic themes and with block themes."
+msgid "Neither is needed once a shop-level placement is on. They put the notice next to the decision to buy, which is one of the places the Commission's guidelines illustrate. Both are off out of the box."
 msgstr ""
 
 #: includes/clases/class-apg-guarantee-help.php:149
+msgid "under the add-to-cart button, as the sentence that opens the notice or as the whole notice. It works with classic themes and with block themes."
+msgstr ""
+
+#: includes/clases/class-apg-guarantee-help.php:150
 msgid "under the cart totals, in the classic cart and after the Cart block."
 msgstr ""
 
-#: includes/clases/class-apg-guarantee-help.php:156
+#: includes/clases/class-apg-guarantee-help.php:157
 msgid "The label of the commercial guarantee of durability a producer can offer: free of charge, for the whole product and for more than two years. The guarantee is the producer's, so the label goes per product, with what the producer gives you; the shop should not go looking for it."
 msgstr ""
 
-#: includes/clases/class-apg-guarantee-help.php:157
+#: includes/clases/class-apg-guarantee-help.php:158
 msgid "EU GARAN tab"
 msgstr ""
 
-#: includes/clases/class-apg-guarantee-help.php:157
+#: includes/clases/class-apg-guarantee-help.php:158
 msgid "in the product data box: the duration in years (more than two, in whole or half years such as 3, 5 or 2,5), the producer and the model identifier, the three editable fields of the label. The label stays off until the three are there. Each variation can set its own and inherits the rest from the product."
 msgstr ""
 
-#: includes/clases/class-apg-guarantee-help.php:158
+#: includes/clases/class-apg-guarantee-help.php:159
 msgid "if the producer gave you the label already filled in, upload it in the same tab and it is shown as it came instead of being drawn."
 msgstr ""
 
-#: includes/clases/class-apg-guarantee-help.php:159
+#: includes/clases/class-apg-guarantee-help.php:160
 msgid "How it is drawn"
 msgstr ""
 
-#: includes/clases/class-apg-guarantee-help.php:159
+#: includes/clases/class-apg-guarantee-help.php:160
 msgid "on the Commission's own template, with only the three fields filled in and in the typeface the guidelines name, Inter. A value too long for its box is printed smaller rather than over the QR code, and the product screen warns you when that happens."
 msgstr ""
 
-#: includes/clases/class-apg-guarantee-help.php:160
+#: includes/clases/class-apg-guarantee-help.php:161
 msgid "on the product page, as the full label or as the nested one that opens it; before the place-order button, nested, one per product; as a line of text in the cart; on the order screen; and in the order email as an image, which needs the GD extension of PHP. Site Health tells you if it is missing."
 msgstr ""
 
-#: includes/clases/class-apg-guarantee-help.php:167
+#: includes/clases/class-apg-guarantee-help.php:168
 msgid "For the invoices of PDF Invoices & Packing Slips for WooCommerce, by WP Overnight. The notice itself already travels as a PDF with the order email; the invoice gets a short reminder of the legal guarantee with the Your Europe link and the national note, and the EU GARAN label of each line in words."
 msgstr ""
 
-#: includes/clases/class-apg-guarantee-help.php:172
+#: includes/clases/class-apg-guarantee-help.php:173
 msgid "Wording and the national note"
 msgstr ""
 
-#: includes/clases/class-apg-guarantee-help.php:174
+#: includes/clases/class-apg-guarantee-help.php:175
 msgid "The notice is the Commission's and cannot be touched. These two texts are yours: the line that opens it and the national note printed beside it."
 msgstr ""
 
-#: includes/clases/class-apg-guarantee-help.php:175
+#: includes/clases/class-apg-guarantee-help.php:176
 msgid "used by every placement, and the title of the modal. Leave it empty for the default wording."
 msgstr ""
 
-#: includes/clases/class-apg-guarantee-help.php:176
+#: includes/clases/class-apg-guarantee-help.php:177
 msgid "the official notice says \"minimum two years\" because that is the European floor and the file may not be edited. Where your own country grants longer, this is how you tell the customer, next to the notice and never inside it."
 msgstr ""
 
-#: includes/clases/class-apg-guarantee-help.php:177
+#: includes/clases/class-apg-guarantee-help.php:178
 msgid "the text of that note. Empty, it states the three years of Article 120.1 TRLGDCU in Spain, the three years of Article 12 of Decree-Law 84/2021 in Portugal or the three years the seller answers for under the Swedish Consumer Sales Act, and it arrives switched on when the shop sells from one of those three countries. The country is read from your WooCommerce base location, never guessed from the language."
 msgstr ""
 
-#: includes/clases/class-apg-guarantee-help.php:178
+#: includes/clases/class-apg-guarantee-help.php:179
 msgid "linked from the national note, and the page the menu item points at. Defaults to the Terms and conditions page of WooCommerce, which is not the same thing as the privacy policy page."
 msgstr ""
 
-#: includes/clases/class-apg-guarantee-help.php:179
+#: includes/clases/class-apg-guarantee-help.php:180
 msgid "creates a published page holding the official notice and your guarantee terms, and selects it here. Uninstalling the plugin never deletes it: it is your content."
 msgstr ""
 
-#: includes/clases/class-apg-guarantee-help.php:186
+#: includes/clases/class-apg-guarantee-help.php:187
 msgid "The official notice is the European summary. What it does not say is what your shop does: how long the guarantee runs here, how a customer claims it and who they write to."
 msgstr ""
 
-#: includes/clases/class-apg-guarantee-help.php:187
+#: includes/clases/class-apg-guarantee-help.php:188
 msgid "your own terms, shown by the [apg_guarantee_terms] shortcode. Leave it empty to use the suggested text, which appears greyed out in the field. Read it before you publish it: it describes what the law already grants, but only you know how your shop handles a claim, and it has no legal value until you have made it yours."
 msgstr ""
 
-#: includes/clases/class-apg-guarantee-help.php:192
+#: includes/clases/class-apg-guarantee-help.php:193
 msgid "Shortcodes and blocks"
 msgstr ""
 
-#: includes/clases/class-apg-guarantee-help.php:194
+#: includes/clases/class-apg-guarantee-help.php:195
 msgid "For placing the notice somewhere the settings above do not reach. The block editor has the same three as blocks (Legal guarantee notice, Legal guarantee button and Guarantee terms), plus the EU GARAN label block for the product template."
 msgstr ""
 
-#: includes/clases/class-apg-guarantee-help.php:195
+#: includes/clases/class-apg-guarantee-help.php:196
 msgid "the official notice printed in the page, at full size, with the Your Europe link and the national note under it. For a page devoted to the guarantee, where the notice is the content rather than a reminder."
 msgstr ""
 
-#: includes/clases/class-apg-guarantee-help.php:196
+#: includes/clases/class-apg-guarantee-help.php:197
 msgid "your guarantee terms, the text above."
 msgstr ""
 
-#: includes/clases/class-apg-guarantee-help.php:197
+#: includes/clases/class-apg-guarantee-help.php:198
 msgid "the button that opens the notice in a modal. Accepts label, class and style, the same three styles as the placements."
 msgstr ""
 
@@ -1030,50 +1034,62 @@ msgstr ""
 msgid "Close"
 msgstr ""
 
-#: includes/clases/registro.php:37
+#. translators: 1: two-letter language code, e.g. ES. 2: how it was shown.
+#: includes/clases/pago.php:167
+#, php-format
+msgid "EU legal guarantee notice shown on the order payment page, in %1$s: %2$s."
+msgstr ""
+
+#: includes/clases/pago.php:170
+#: includes/clases/registro.php:87
+msgid "the whole notice, on the page"
+msgstr ""
+
+#: includes/clases/pago.php:171
+#: includes/clases/registro.php:88
+msgid "a sentence that opens it on the first click"
+msgstr ""
+
+#: includes/clases/registro.php:43
+msgid "the order was placed by an AI assistant over the Universal Commerce Protocol, which opens no checkout page"
+msgstr ""
+
+#: includes/clases/registro.php:47
 msgid "the checkout placement is switched off"
 msgstr ""
 
-#: includes/clases/registro.php:41
+#: includes/clases/registro.php:51
 msgid "the order has no goods"
 msgstr ""
 
-#: includes/clases/registro.php:45
+#: includes/clases/registro.php:55
 msgid "there is no notice file for the language of the visitor"
 msgstr ""
 
-#: includes/clases/registro.php:49
+#: includes/clases/registro.php:59
 msgid "the apg_guarantee_show_notice filter hid it"
 msgstr ""
 
 #. translators: 1: two-letter language code, e.g. ES. 2: how it was shown.
-#: includes/clases/registro.php:74
+#: includes/clases/registro.php:84
 #, php-format
 msgid "EU legal guarantee notice shown at the checkout, in %1$s: %2$s."
 msgstr ""
 
-#: includes/clases/registro.php:77
-msgid "the whole notice, on the page"
-msgstr ""
-
-#: includes/clases/registro.php:78
-msgid "a sentence that opens it on the first click"
-msgstr ""
-
 #. translators: %s: reason, e.g. "the order has no goods".
-#: includes/clases/registro.php:85
+#: includes/clases/registro.php:95
 #, php-format
 msgid "EU legal guarantee notice not shown at the checkout: %s."
 msgstr ""
 
 #. translators: 1: product name. 2: the guarantee in one line, e.g. "5 years from Acme, EU GARAN label".
-#: includes/clases/registro.php:95
+#: includes/clases/registro.php:105
 #, php-format
 msgid "EU GARAN label shown for %1$s: %2$s."
 msgstr ""
 
 #. translators: 1: two-letter language code, e.g. ES. 2: email title, e.g. "Processing order".
-#: includes/clases/registro.php:163
+#: includes/clases/registro.php:176
 #, php-format
 msgid "Official PDF of the EU legal guarantee notice, in %1$s, attached to the customer email \"%2$s\"."
 msgstr ""

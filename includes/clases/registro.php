@@ -33,6 +33,16 @@ function apg_guarantee_order_note_enabled() {
  * @return string
  */
 function apg_guarantee_checkout_missing_reason( $order ) {
+	// A purchase placed over the Universal Commerce Protocol renders no checkout
+	// page, so the notice cannot have been shown there however the shop is set up.
+	// This is checked first because the settings would otherwise answer "it was
+	// shown", and that answer is the record itself: the one thing the merchant
+	// relies on when a customer or an authority asks. The buyer is shown the
+	// notice on the order payment page instead (see includes/clases/pago.php).
+	if ( apg_guarantee_is_ucp_request() ) {
+		return __( 'the order was placed by an AI assistant over the Universal Commerce Protocol, which opens no checkout page', 'apg-legal-guarantee-notice' );
+	}
+
 	if ( ! apg_guarantee_checkout_enabled() ) {
 		return __( 'the checkout placement is switched off', 'apg-legal-guarantee-notice' );
 	}
@@ -103,6 +113,9 @@ function apg_guarantee_record_checkout( $order ) {
 
 	$order->add_order_note( implode( "\n", $lines ) );
 	$order->update_meta_data( '_apg_guarantee_recorded', '1' );
+	// Whether the notice was actually shown, so the order payment page knows if it
+	// still has to show it (see apg_guarantee_pay_notice_needed()).
+	$order->update_meta_data( '_apg_guarantee_checkout_shown', '' === $reason ? '1' : '0' );
 	$order->save();
 }
 

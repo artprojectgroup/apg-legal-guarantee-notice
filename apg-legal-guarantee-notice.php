@@ -1,7 +1,7 @@
 <?php
 /*
 Plugin Name: APG Legal Guarantee Notice
-Version: 0.5.2
+Version: 0.6.0
 Plugin URI: https://artprojectgroup.es/plugins-para-wordpress/apg-aviso-de-garantia-legal
 Description: Shows the official EU harmonised notice on the legal guarantee of conformity, in the design Commission Implementing Regulation (EU) 2025/1960 fixes.
 Author URI: https://artprojectgroup.es/
@@ -11,7 +11,7 @@ License URI: https://www.gnu.org/licenses/gpl-3.0.html
 Requires at least: 6.0
 Requires PHP: 7.4
 WC requires at least: 7.0
-WC tested up to: 11.3.1
+WC tested up to: 11.4.1
 Text Domain: apg-legal-guarantee-notice
 Domain Path: /languages
 
@@ -22,7 +22,7 @@ Domain Path: /languages
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'apg_guarantee_VERSION', '0.5.2' );
+define( 'apg_guarantee_VERSION', '0.6.0' );
 define( 'apg_guarantee_DIRECCION', __FILE__ );
 
 /**
@@ -77,6 +77,7 @@ require_once plugin_dir_path( __FILE__ ) . 'includes/clases/bienes.php';
 require_once plugin_dir_path( __FILE__ ) . 'includes/clases/garan.php';
 require_once plugin_dir_path( __FILE__ ) . 'includes/clases/garan-tienda.php';
 require_once plugin_dir_path( __FILE__ ) . 'includes/clases/checkout.php';
+require_once plugin_dir_path( __FILE__ ) . 'includes/clases/pago.php';
 require_once plugin_dir_path( __FILE__ ) . 'includes/clases/producto.php';
 require_once plugin_dir_path( __FILE__ ) . 'includes/clases/emails.php';
 require_once plugin_dir_path( __FILE__ ) . 'includes/clases/registro.php';

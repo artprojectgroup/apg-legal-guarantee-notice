@@ -5,9 +5,9 @@ Tags: legal guarantee, consumer rights, woocommerce, eu, conformity
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.5.2
+Stable tag: 0.6.0
 WC requires at least: 7.0
-WC tested up to: 11.3.1
+WC tested up to: 11.4.1
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -28,7 +28,8 @@ Article 22a of Directive 2011/83/EU, added by Directive (EU) 2024/825, has the M
 * At the checkout, the product page and the cart, either the sentence that opens the notice or the whole notice with nothing to click, which is what part of the German doctrine asks for.
 * The EU GARAN label of the commercial guarantee of durability, per product and per variation, drawn on the Commission's own template with the duration, the producer and the model identifier, or the label the producer handed over. It is shown on the product page, before the place-order button, in the cart and in the order email.
 * Left out of purchases made only of virtual products, since the legal guarantee covers goods.
-* A private note on each order with what the customer was shown: how and in which language the notice appeared at the checkout, the GARAN labels and the email that carried the official PDF.
+* Compatible with WooCommerce's Universal Commerce Protocol: when no checkout ever opens, because an AI assistant placed the order or it was written from the dashboard, the notice is shown on the order payment page and the record on the order says so.
+* A private note on each order with what the customer was shown: how and in which language the notice appeared, at the checkout or on the payment page, the GARAN labels and the email that carried the official PDF.
 * Every placement chooses its own wording style — text, icon and text, or icon only — and its own colours, hover colours and font size, all starting on "inherit from the theme".
 * In the customer order emails, which the guidelines also ask for, with the official PDF attached in the customer's language.
 * The clickable link to Your Europe that has to accompany the notice, in the right language.
@@ -124,6 +125,10 @@ No. That one is Article 11a, added by Directive (EU) 2023/2673, and it is covere
 2. The settings screen.
 
 == Changelog ==
+= 0.6.0 =
+* New placement on the order payment page, which shows the notice when the order never went through a checkout, as an order written from the dashboard or one placed by an AI assistant over the Universal Commerce Protocol.
+* The record on the order no longer says the notice was shown at a checkout that never opened, and names the reason instead.
+
 = 0.5.2 =
 * The legal notes no longer present the Directive as binding on the shop: what each shop owes comes from its own national law, and what applies directly is the Regulation that fixes the design of the notice.
 * The national note for Sweden now states the three years the seller answers for, instead of three years to claim, which is not what the Swedish act says.
@@ -166,6 +171,9 @@ No. That one is Article 11a, added by Directive (EU) 2023/2673, and it is covere
 * First release.
 
 == Upgrade Notice ==
+= 0.6.0 =
+* The notice now reaches orders that never went through a checkout, on their payment page, and the record on the order stops claiming a checkout that never opened.
+
 = 0.5.1 =
 * Security fix in the EU GARAN error messages of the product screen.
 
