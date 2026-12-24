@@ -38,7 +38,7 @@ El artículo 22 bis de la Directiva 2011/83/UE, que añadió la Directiva (UE) 2
 - En Finalizar compra, la ficha y el carrito, la frase que abre el aviso o el aviso completo sin nada que pulsar, que es lo que pide parte de la doctrina alemana.
 - La etiqueta GARAN de la garantía comercial de durabilidad, por producto y por variación, dibujada sobre la plantilla oficial de la Comisión con la duración, el productor y el modelo, o la etiqueta que te haya dado el productor. Sale en la ficha, antes de realizar el pedido, en el carrito y en el correo del pedido.
 - Fuera de las compras hechas sólo de productos virtuales, porque la garantía legal cubre bienes.
-- Compatible con el Universal Commerce Protocol de WooCommerce: cuando no llega a abrirse Finalizar compra, porque el pedido lo ha hecho un asistente de IA o se ha escrito desde el escritorio, el aviso sale en la página de pago del pedido y la nota del pedido lo deja dicho.
+- Compatible con el Universal Commerce Protocol (UCP) de WooCommerce: cuando no llega a abrirse Finalizar compra, porque el pedido lo ha hecho un asistente de IA o se ha escrito desde el escritorio, el aviso sale en la página de pago del pedido y la nota del pedido lo deja dicho.
 - Una nota privada en cada pedido con lo que se le mostró al cliente: cómo y en qué idioma salió el aviso, en Finalizar compra o en la página de pago, las etiquetas GARAN y el correo que llevó el PDF oficial.
 - Cada colocación elige su estilo —texto, icono y texto, o solo icono— y sus colores, colores al pasar el ratón y tamaño de letra, todos partiendo de "heredar del tema".
 - En los correos de pedido al cliente, que es lo que piden también las guías, con el PDF oficial adjunto en el idioma del cliente.
@@ -149,7 +149,7 @@ No. Aquel es el artículo 11 bis, que añadió la Directiva (UE) 2023/2673, y lo
 ## Changelog
 
 ### 0.6.0
-- Nueva colocación en la página de pago del pedido, que muestra el aviso cuando el pedido no ha pasado por Finalizar compra, como los escritos desde el escritorio o los que hace un asistente de IA con el Universal Commerce Protocol.
+- Nueva colocación en la página de pago del pedido, que muestra el aviso cuando el pedido no ha pasado por Finalizar compra, como los escritos desde el escritorio o los que hace un asistente de IA con el Universal Commerce Protocol (UCP).
 - La nota del pedido ya no dice que el aviso se mostró en un Finalizar compra que nunca llegó a abrirse, y apunta el motivo.
 
 ### 0.5.2
